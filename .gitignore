@@ -1,0 +1,19 @@
+# Env files
+.env
+.env.local
+
+# Google OAuth
+credentials.json
+token.json
+
+# Temporary files
+.tmp/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
