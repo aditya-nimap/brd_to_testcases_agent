@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+python-docx
+tavily-python
+python-dotenv
+pandas
+openpyxl
+groq
